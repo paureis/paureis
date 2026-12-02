@@ -187,7 +187,7 @@ The latest public releases across my open-source projects, refreshed every night
 <!--shipping:start-->
 | Project | Latest release | Date | Releases in the last 30 days |
 |---|---|---|---|
-| [pau-skills](https://github.com/paureis/pau-skills) | [v0.27.3](https://github.com/paureis/pau-skills/releases/tag/v0.27.3) | 2026-11-30 | 11 |
+| [pau-skills](https://github.com/paureis/pau-skills) | [v0.27.4](https://github.com/paureis/pau-skills/releases/tag/v0.27.4) | 2026-12-01 | 12 |
 | [cloudpin](https://github.com/paureis/cloudpin) | [v1.2.3](https://github.com/paureis/cloudpin/releases/tag/v1.2.3) | 2026-11-05 | 2 |
 | [cloudpin-action](https://github.com/paureis/cloudpin-action) | [v1.0.0](https://github.com/paureis/cloudpin-action/releases/tag/v1.0.0) | 2026-10-30 | 0 |
 <!--shipping:end-->
